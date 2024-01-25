@@ -1,1 +1,19 @@
-Env
+## Environment variables used to run the project
+
+```env
+AUTH_GITHUB_ID=The github app id
+AUTH_GITHUB_SECRET=The github app secret
+
+AUTH_GOOGLE_ID=The google app id
+AUTH_GOOGLE_SECRET=The google app secret
+
+AUTH_SECRET=The secret used to sign the JWT tokens (generate with `openssl rand -hex 32` or https://generate-secret.vercel.app/32)
+
+BUNDLE_ANALYZE=Set to true to enable bundle analyzer (default should be false)
+
+DB_URL=The postgres database URL (ex: postgres://user:password@host:port/database)
+
+NEXTAUTH_URL=The Host header for authentification (ex: http://localhost:3000)
+```
+
+You can find an example of this `.env` file at the root of the project, [here](https://github.com/Sawangg/madle/blob/master/.env.example).
